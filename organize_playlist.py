@@ -255,12 +255,12 @@ def organize(source: str) -> tuple[str, Counter[str]]:
         )
 
     for category in sorted(grouped, key=sort_category):
-        output.append(f"\\n# ===== {category} ({len(grouped[category])}) =====")
+        output.append(f"\n# ===== {category} ({len(grouped[category])}) =====")
         for _, extinf, url in sorted(grouped[category], key=lambda item: item[0]):
             output.extend((extinf, url))
             counts[category] += 1
 
-    return "\\n".join(output) + "\\n", counts
+    return "\n".join(output) + "\n", counts
 
 def download() -> str:
     request = urllib.request.Request(SOURCE_URL, headers={
