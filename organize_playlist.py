@@ -98,51 +98,50 @@ def metadata(extinf: str) -> tuple[str, str]:
     return group, name
 
 def classify(group: str, name: str, url: str) -> str:
+    """Map every source group to one short, stable category."""
     value = f"{group} {name}".casefold()
-    group_value = group.strip().casefold()
 
+    # Adult content must be detected before all other categories.
     if contains(value, ("18+", "xxx", "для дорос", "для взрос", "adult")):
         return "18+"
+
     if contains(value, ("аніме", "аниме", "anime", "manga")):
-        return "Аніме"
-    if contains(value, ("мультф", "мультик", "cartoon", "animation", "анімац", "анимац")):
-        return "Мультфільми"
-    if contains(value, ("дитяч", "детск", "kids", "children", "baby", "junior")):
-        return "Дитячі"
+        return "Діти"
+    if contains(value, ("мультф", "мультик", "cartoon", "animation", "анімац", "анимац",
+                        "дитяч", "детск", "kids", "children", "baby", "junior")):
+        return "Діти"
 
-    is_movie = bool(MOVIE_GROUP.search(group)) or bool(re.search(r"/(films?|movies?|vod)/|/content/stream/(new|films)/", url, re.I))
+    is_movie = (
+        bool(MOVIE_GROUP.search(group))
+        or bool(re.search(r"/(films?|movies?|vod)/|/content/stream/(new|films)/", url, re.I))
+        or contains(value, ("кіно", "кино", "movie", "film", "cinema", "кінозал", "кинозал"))
+    )
     if is_movie:
-        return f"Фільми | {genre_for(name)}"
+        return "Кіно"
 
-    if contains(value, ("серіал", "сериал", "series", "serial")):
-        return f"Серіали | {genre_for(name)}"
-
+    if contains(value, ("серіал", "сериал", "series", "serial", "episode")):
+        return "Серіали"
     if contains(value, ("радіо", "радио", "radio")):
         return "Радіо"
-    if contains(value, ("музик", "музык", "music", "mtv", "concert", "концерт")):
-        return "Музика"
-    if contains(value, ("спорт", "sport", "football", "футбол", "boxing", "бокс", "hockey", "хокей", "tennis", "теніс")):
+    if contains(value, ("спорт", "sport", "football", "футбол", "boxing", "бокс",
+                        "hockey", "хокей", "tennis", "теніс")):
         return "Спорт"
     if contains(value, ("новин", "новост", "news", "інформац", "информац")):
         return "Новини"
-    if contains(value, ("пізнав", "познав", "наук", "science", "discovery", "history", "істор", "истор", "nature", "природ", "animal", "тварин", "документ")):
+    if contains(value, ("музик", "музык", "music", "mtv", "concert", "концерт")):
+        return "Музика"
+    if contains(value, ("пізнав", "познав", "наук", "science", "discovery", "history",
+                        "істор", "истор", "nature", "природ", "animal", "тварин",
+                        "документ", "relax", "релакс", "travel", "подорож")):
         return "Пізнавальні"
-    if contains(value, ("relax", "релакс", "nature", "природа", "travel", "подорож")):
-        return "Пізнавальні"
-    if contains(value, ("кухня", "кулинар", "culinary", "food", "їжа")):
-        return "Кулінарія"
-    if contains(value, ("розваж", "развлек", "entertainment", "show", "шоу", "реаліті", "реалити", "reality", "гумор", "юмор")):
-        return "Розважальні"
-    if contains(value, ("кино", "кіно", "movie", "film", "cinema", "kino+", "кіно+", "киноканал", "кіно канал")):
-        return "Кіно та серіали"
+    if contains(value, ("кухня", "кулинар", "culinary", "food", "їжа", "розваж",
+                        "развлек", "entertainment", "show", "шоу", "реаліті",
+                        "реалити", "reality", "гумор", "юмор")):
+        return "Розваги"
 
-    if group_value in COUNTRY_GROUP or group_value == "общие" or re.match(r"^[tт]ест", group_value, re.I) or re.search(r"[🇺🇦🇺🇸🇬🇧🇩🇪🇫🇷🇵🇱🇮🇹🇪🇸🇹🇷🇨🇦🇨🇿🇳🇱🇷🇴🇦🇲🇺🇿🇦🇿]", group):
-        return "ТБ | Загальні"
-    if group_value in {"default", "undefined", "none", "other", "others", "разное", "різне", ""}:
-        return "ТБ | Загальні"
-    if re.search(r"(test|тест|vpn|uplink|internet|telecom|нет|оргтех|datacamp|turon|инет|велком)", group, re.I):
-        return "ТБ | Загальні"
-    return group.strip()
+    # Country, regional, temporary and unrecognized source groups are kept together.
+    # This prevents source-specific labels from creating dozens of one-channel groups.
+    return "ТБ"
 
 def rewrite_extinf(extinf: str, category: str) -> str:
     if re.search(r'group-title="[^"]*"', extinf, re.I):
@@ -221,59 +220,47 @@ def organize(source: str) -> tuple[str, Counter[str]]:
     if not entries:
         raise ValueError("У вихідному M3U не знайдено жодного запису")
 
-    prepared = []
-    probe_candidates = []
-    seen_probe_urls = set()
+    grouped: dict[str, list[tuple[str, str, str]]] = {}
     for extinf, url in entries:
         group, name = metadata(extinf)
-        base_category = classify(group, name, url)
-        stream_type = initial_stream_type(group, name, base_category, url)
-        if (".m3u8" in url.casefold() or re.search(r"\.(?:mp4|m4v|mkv|avi|mov|webm)(?:$|[?#])", url, re.I)) and url not in seen_probe_urls:
-            seen_probe_urls.add(url)
-            probe_candidates.append(url)
-        prepared.append((extinf, url, group, name, base_category, stream_type))
-
-    probe_urls = probe_candidates[:PROBE_LIMIT]
-    probe_results = {}
-    if probe_urls:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=PROBE_WORKERS) as executor:
-            futures = {executor.submit(probe_stream, url): url for url in probe_urls}
-            for future in concurrent.futures.as_completed(futures):
-                url = futures[future]
-                try:
-                    probe_results[url] = future.result()
-                except Exception:
-                    probe_results[url] = ("UNKNOWN", "unknown")
-
-    grouped: dict[str, list[tuple[str, str, str]]] = {}
-    for extinf, url, group, name, base_category, stream_type in prepared:
-        probed_type, seekability = probe_results.get(url, ("UNKNOWN", "unknown"))
-        if probed_type in {"LIVE", "VOD"}:
-            stream_type = probed_type
-        elif url in probe_results and re.search(r"\.(?:mp4|m4v|mkv|avi|mov|webm)(?:$|[?#])", url, re.I):
-            stream_type = "UNKNOWN"
+        category = classify(group, name, url)
         quality = quality_for(extinf, group, name, url)
-        seek_label = "так" if seekability == "yes" else "не підтверджено"
-        vod_seek_group = f" | Перемотування: {seek_label}" if stream_type == "VOD" else ""
-        category = f"{quality} | {stream_type}{vod_seek_group} | {base_category}"
-        rewritten = rewrite_extinf(extinf, category)
-        grouped.setdefault(category, []).append((name.casefold(), rewritten, url))
+        group_title = f"{quality} | {category}"
+        rewritten = rewrite_extinf(extinf, group_title)
+        grouped.setdefault(group_title, []).append((name.casefold(), rewritten, url))
 
     output = [header]
     counts: Counter[str] = Counter()
     quality_order = {"HD": 0, "SD": 1}
-    type_order = {"LIVE": 0, "VOD": 1, "UNKNOWN": 2}
+    category_order = {
+        "ТБ": 0,
+        "Кіно": 1,
+        "Серіали": 2,
+        "Спорт": 3,
+        "Новини": 4,
+        "Музика": 5,
+        "Діти": 6,
+        "Пізнавальні": 7,
+        "Розваги": 8,
+        "Радіо": 9,
+        "18+": 10,
+    }
 
     def sort_category(category: str) -> tuple[int, int, str]:
-        quality, stream_type, subcategory = category.split(" | ", 2)
-        return quality_order.get(quality, 2), type_order.get(stream_type, 3), subcategory.casefold()
+        quality, label = category.split(" | ", 1)
+        return (
+            quality_order.get(quality, 2),
+            category_order.get(label, 99),
+            label.casefold(),
+        )
 
     for category in sorted(grouped, key=sort_category):
-        output.append(f"\n# ===== {category} ({len(grouped[category])}) =====")
+        output.append(f"\\n# ===== {category} ({len(grouped[category])}) =====")
         for _, extinf, url in sorted(grouped[category], key=lambda item: item[0]):
             output.extend((extinf, url))
             counts[category] += 1
-    return "\n".join(output) + "\n", counts
+
+    return "\\n".join(output) + "\\n", counts
 
 def download() -> str:
     request = urllib.request.Request(SOURCE_URL, headers={
