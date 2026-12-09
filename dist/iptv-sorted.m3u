@@ -278,7 +278,7 @@ http://91.205.196.7:8000/play/a02l
 #EXTINF:-1 group-title="HD | ТБ",Ֆիթնես ՏՎ HD
 http://91.205.196.7:8000/play/a02x
 
-# ===== HD | Кіно (890) =====
+# ===== HD | Кіно (879) =====
 #EXTINF:-1 tvg-id=".red HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" catchup-days="0", .red HD
 https://live.uspeh.my/8929/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-11/fa/6a/fa6a945e44e29cc89d422a21f013e0f8.jpg", 12 обезьян (1995)
@@ -441,28 +441,6 @@ https://live.uspeh.my/8533/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://live.uspeh.my/8569/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="Hollywood HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/Hollywood%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8651/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7", Hollywood HD
 https://live.uspeh.my/8651/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Бумажный дом HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_bum_dom.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9052/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Бумажный дом HD
-https://live.uspeh.my/9052/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Время HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_time.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9054/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Время HD
-https://live.uspeh.my/9054/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Герой HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_geroy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9055/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Герой HD
-https://live.uspeh.my/9055/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Доктор HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_doctor.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9058/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Доктор HD
-https://live.uspeh.my/9058/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Комедия HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_comedy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9063/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Комедия HD
-https://live.uspeh.my/9063/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Космос HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Космос HD
-https://live.uspeh.my/9064/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Марвел vs DC HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvel.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9071/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Марвел vs DC HD
-https://live.uspeh.my/9071/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Марвел сериалы HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvser.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9073/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Марвел сериалы HD
-https://live.uspeh.my/9073/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Новинки HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_new_movies.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9077/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Новинки HD
-https://live.uspeh.my/9077/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Сваты HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_svaty.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9080/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Сваты HD
-https://live.uspeh.my/9080/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9084/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Счастливого нового года HD
-https://live.uspeh.my/9084/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="KIONХИТ HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/KION%20%D0%A5%D0%B8%D1%82%20HD.png" catchup-days="0", KIONХИТ HD
 https://live.uspeh.my/8966/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/25/19/2519974cc9e01b4226a62aab4e3a0b0d.jpg", LEGO Звёздные войны: Мандалорец (2026)
@@ -2707,6 +2685,30 @@ https://live.uspeh.my/8954/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://live.uspeh.my/8960/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="CineMan Фитнес HD" group-title="HD | CineMan"  tvg-logo="https://icon.uspeh.my/icon/cineman-fitnes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8771/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", CineMan Фитнес HD
 https://live.uspeh.my/8771/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+
+# ===== HD | KernelTV (11) =====
+#EXTINF:-1 tvg-id="Kernel TV Бумажный дом HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_bum_dom.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9052/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Бумажный дом HD
+https://live.uspeh.my/9052/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Время HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_time.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9054/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Время HD
+https://live.uspeh.my/9054/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Герой HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_geroy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9055/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Герой HD
+https://live.uspeh.my/9055/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Доктор HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_doctor.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9058/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Доктор HD
+https://live.uspeh.my/9058/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Комедия HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_comedy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9063/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Комедия HD
+https://live.uspeh.my/9063/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Космос HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Космос HD
+https://live.uspeh.my/9064/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Марвел vs DC HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvel.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9071/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Марвел vs DC HD
+https://live.uspeh.my/9071/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Марвел сериалы HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvser.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9073/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Марвел сериалы HD
+https://live.uspeh.my/9073/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Новинки HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_new_movies.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9077/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Новинки HD
+https://live.uspeh.my/9077/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Сваты HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_svaty.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9080/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Сваты HD
+https://live.uspeh.my/9080/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="HD | KernelTV"  tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9084/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Счастливого нового года HD
+https://live.uspeh.my/9084/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 
 # ===== HD | Серіали (3) =====
 #EXTINF:-1 group-title="HD | Серіали",VIP Serial HD
