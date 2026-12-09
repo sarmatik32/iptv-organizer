@@ -11,6 +11,7 @@ Categories:
 - **Кіно** — movies and cinema channels; movie genres are intentionally combined to avoid hundreds of tiny groups.
 - **MM** — all channels whose names start with MM.
 - **CineMan** — all channels whose names start with CineMan.
+- **KernelTV** — all channels whose names start with KernelTV.
 - **Серіали** — series and episodes.
 - **Спорт** — sports channels.
 - **Новини** — news and information.
