@@ -9,6 +9,8 @@ The playlist uses a compact, consistent structure: **HD / SD → short content c
 Categories:
 - **ТБ** — general, regional and country-specific TV channels.
 - **Кіно** — movies and cinema channels; movie genres are intentionally combined to avoid hundreds of tiny groups.
+- **MM** — all channels whose names start with MM.
+- **CineMan** — all channels whose names start with CineMan.
 - **Серіали** — series and episodes.
 - **Спорт** — sports channels.
 - **Новини** — news and information.
