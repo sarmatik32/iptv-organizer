@@ -52,6 +52,9 @@ def classify(group: str, name: str, url: str) -> str:
     if contains(value, ("18+", "xxx", "для дорос", "для взрос", "adult")):
         return "18+"
 
+    if re.match(r"^\s*(?:MM|CineMan)\b", name, re.I):
+        return "MM" if re.match(r"^\s*MM\b", name, re.I) else "CineMan"
+
     if contains(value, ("аніме", "аниме", "anime", "manga")):
         return "Діти"
     if contains(value, ("мультф", "мультик", "cartoon", "animation", "анімац", "анимац",
@@ -128,15 +131,17 @@ def organize(source: str) -> tuple[str, Counter[str]]:
     category_order = {
         "ТБ": 0,
         "Кіно": 1,
-        "Серіали": 2,
-        "Спорт": 3,
-        "Новини": 4,
-        "Музика": 5,
-        "Діти": 6,
-        "Пізнавальні": 7,
-        "Розваги": 8,
-        "Радіо": 9,
-        "18+": 10,
+        "MM": 2,
+        "CineMan": 3,
+        "Серіали": 4,
+        "Спорт": 5,
+        "Новини": 6,
+        "Музика": 7,
+        "Діти": 8,
+        "Пізнавальні": 9,
+        "Розваги": 10,
+        "Радіо": 11,
+        "18+": 12,
     }
 
     def sort_category(category: str) -> tuple[int, int, str]:
