@@ -57,7 +57,7 @@ def classify(group: str, name: str, url: str) -> str:
         return "MM"
     if re.match(r"^\s*CineMan\b", name, re.I):
         return "CineMan"
-    if re.match(r"^\s*KernelTV\b", name, re.I):
+    if re.match(r"^\s*Kernel[\s_-]*TV\b", name, re.I):
         return "KernelTV"
 
     if contains(value, ("аніме", "аниме", "anime", "manga")):
