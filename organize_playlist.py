@@ -186,7 +186,7 @@ def load_sources(urls: list[str]) -> list[tuple[str, datetime, list[tuple[str, s
     loaded.sort(key=lambda item: (item[1], -item[3]), reverse=True)
     return loaded
 
-def organize(sources: list[tuple[str, datetime, list[tuple[str, str]]]]) -> tuple[str, Counter[str], dict[str, int]]:
+def organize(sources: list[tuple[str, datetime, list[tuple[str, str]], int]]) -> tuple[str, Counter[str], dict[str, int]]:
     header = "#EXTM3U"
     grouped: dict[str, list[tuple[str, str, str]]] = {}
     seen_names: set[tuple[str, str]] = set()
@@ -194,7 +194,7 @@ def organize(sources: list[tuple[str, datetime, list[tuple[str, str]]]]) -> tupl
     source_stats: dict[str, int] = {}
     duplicates = 0
 
-    for url, _, entries in sources:
+    for url, _, entries, _ in sources:
         kept = 0
         for extinf, stream_url in entries:
             group, name = metadata(extinf)
