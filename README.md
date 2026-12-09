@@ -4,18 +4,22 @@ Automatically downloads the source M3U and publishes a sorted playlist at `dist/
 
 ## Sorting
 
-The playlist is grouped in this order: **HD / SD → LIVE / VOD / UNKNOWN → content category and genre**.
+The playlist uses a compact, consistent structure: **HD / SD → short content category**.
 
-- **HD** — source explicitly marks HD, Full HD, 720p/1080p/1440p/2160p, 4K, 8K or UHD.
-- **SD** — no explicit HD quality marker was found; quality is not guessed.
-- **LIVE** — live TV/radio/channel streams, based on source group metadata, URL hints or a live HLS playlist.
-- **VOD** — films and series, VOD URL paths, completed HLS playlists, or direct media files with HTTP byte-range support.
-- **UNKNOWN** — stream type cannot be confirmed. The script does not force uncertain entries into LIVE or VOD.
-- VOD groups additionally show **Перемотування: так** when HLS VOD markers or HTTP byte-range support confirm seeking; otherwise they show **Перемотування: не підтверджено**.
+Categories:
+- **ТБ** — general, regional and country-specific TV channels.
+- **Кіно** — movies and cinema channels; movie genres are intentionally combined to avoid hundreds of tiny groups.
+- **Серіали** — series and episodes.
+- **Спорт** — sports channels.
+- **Новини** — news and information.
+- **Музика** — music and concert channels.
+- **Діти** — children's channels, cartoons and anime.
+- **Пізнавальні** — science, history, nature, documentary and travel.
+- **Розваги** — shows, humor, reality and cooking.
+- **Радіо** — radio stations.
+- **18+** — adult channels.
 
-HLS playlists are inspected for `#EXT-X-ENDLIST` and `#EXT-X-PLAYLIST-TYPE:VOD`. Direct MP4/MKV/AVI/MOV/WebM links are tested with an HTTP Range request. Probes run concurrently with a bounded worker pool and short timeout. Servers that block probes or hide their capabilities can cause UNKNOWN or an unconfirmed seeking label; this is not proof that playback or seeking is impossible.
-
-Films are grouped by genre where metadata contains one. Genres include action, comedy, drama, thriller, horror, science fiction, fantasy, detective/crime, adventure, romance, historical/war, documentary, biography, western, family, music and other genres. Series are grouped by genre. Other categories include cartoons, anime, kids, 18+, cinema channels, music, sports, news, educational, entertainment, cooking, radio and general TV. Countries are not used as output categories.
+Every category is prefixed with **HD** or **SD**. Unknown, regional, temporary and source-specific group names are collected under **ТБ**, so source naming changes do not create dozens of extra categories. Stream type and seekability are not included in group names; they no longer fragment the playlist.
 
 ## Permanent M3U URL
 
