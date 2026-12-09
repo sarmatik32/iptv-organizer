@@ -16,6 +16,7 @@ TIMEOUT = int(os.getenv("DOWNLOAD_TIMEOUT", "120"))
 MAX_BYTES = 150 * 1024 * 1024
 
 MOVIE_GROUP = re.compile(r"(фильм|фільм|кино\s*зал|kino\s*zal|кинозал|4k\s*kino)", re.I)
+
 def contains(value: str, words: tuple[str, ...]) -> bool:
     return any(word in value for word in words)
 
@@ -48,12 +49,16 @@ def classify(group: str, name: str, url: str) -> str:
     """Map every source group to one short, stable category."""
     value = f"{group} {name}".casefold()
 
-    # Adult content must be detected before all other categories.
     if contains(value, ("18+", "xxx", "для дорос", "для взрос", "adult")):
         return "18+"
 
-    if re.match(r"^\s*(?:MM|CineMan)\b", name, re.I):
-        return "MM" if re.match(r"^\s*MM\b", name, re.I) else "CineMan"
+    # Dedicated branded channel collections.
+    if re.match(r"^\s*MM\b", name, re.I):
+        return "MM"
+    if re.match(r"^\s*CineMan\b", name, re.I):
+        return "CineMan"
+    if re.match(r"^\s*KernelTV\b", name, re.I):
+        return "KernelTV"
 
     if contains(value, ("аніме", "аниме", "anime", "manga")):
         return "Діти"
@@ -89,8 +94,6 @@ def classify(group: str, name: str, url: str) -> str:
                         "реалити", "reality", "гумор", "юмор")):
         return "Розваги"
 
-    # Country, regional, temporary and unrecognized source groups are kept together.
-    # This prevents source-specific labels from creating dozens of one-channel groups.
     return "ТБ"
 
 def rewrite_extinf(extinf: str, category: str) -> str:
@@ -100,7 +103,6 @@ def rewrite_extinf(extinf: str, category: str) -> str:
     return extinf if comma < 0 else extinf[:comma] + f' group-title="{category}"' + extinf[comma:]
 
 def quality_for(extinf: str, group: str, name: str, url: str) -> str:
-    """Use explicit source markers; unknown quality is conservatively labeled SD."""
     value = f"{extinf} {group} {name} {url}".casefold()
     hd_patterns = (
         r"\b(?:4k|8k|uhd|ultra[ ._-]?hd|fhd|full[ ._-]?hd)\b",
@@ -109,7 +111,6 @@ def quality_for(extinf: str, group: str, name: str, url: str) -> str:
         r"high[ ._-]?definition",
     )
     return "HD" if any(re.search(pattern, value, re.I) for pattern in hd_patterns) else "SD"
-
 
 def organize(source: str) -> tuple[str, Counter[str]]:
     header, entries = parse_entries(source)
@@ -129,28 +130,14 @@ def organize(source: str) -> tuple[str, Counter[str]]:
     counts: Counter[str] = Counter()
     quality_order = {"HD": 0, "SD": 1}
     category_order = {
-        "ТБ": 0,
-        "Кіно": 1,
-        "MM": 2,
-        "CineMan": 3,
-        "Серіали": 4,
-        "Спорт": 5,
-        "Новини": 6,
-        "Музика": 7,
-        "Діти": 8,
-        "Пізнавальні": 9,
-        "Розваги": 10,
-        "Радіо": 11,
-        "18+": 12,
+        "ТБ": 0, "Кіно": 1, "MM": 2, "CineMan": 3, "KernelTV": 4,
+        "Серіали": 5, "Спорт": 6, "Новини": 7, "Музика": 8, "Діти": 9,
+        "Пізнавальні": 10, "Розваги": 11, "Радіо": 12, "18+": 13,
     }
 
     def sort_category(category: str) -> tuple[int, int, str]:
         quality, label = category.split(" | ", 1)
-        return (
-            quality_order.get(quality, 2),
-            category_order.get(label, 99),
-            label.casefold(),
-        )
+        return quality_order.get(quality, 2), category_order.get(label, 99), label.casefold()
 
     for category in sorted(grouped, key=sort_category):
         output.append(f"\n# ===== {category} ({len(grouped[category])}) =====")
