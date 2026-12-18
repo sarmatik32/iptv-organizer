@@ -1,6 +1,6 @@
 #EXTM3U
 
-# ===== HD | ТБ (169) =====
+# ===== HD | ТБ (166) =====
 #EXTINF:-1 group-title="HD | ТБ",1+1 Ukraine HD
 http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 group-title="HD | ТБ" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
@@ -272,8 +272,6 @@ https://live.uspeh.my/9332/video.m3u8?token=WhobqY9BarAQSVrK
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 group-title="HD | ТБ",Бел 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="HD | ТБ", Блокбастер HD
-http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 tvg-id="ДІМ HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="3", ДІМ HD UA
 https://live.uspeh.my/8211/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | ТБ",Еспресо HD
@@ -317,20 +315,16 @@ https://fr-01.smotret-televizor.sbs/live/A7xk9BdLY_vxj4_H.m3u8
 https://live.uspeh.my/8284/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 tvg-id="Рада HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0", Рада HD UA
 https://live.uspeh.my/8347/video.m3u8?token=WhobqY9BarAQSVrK
-#EXTINF:-1 group-title="HD | ТБ", Роман
-http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="HD | ТБ",Роман HD
+http://tv.ttk.mx:9085
 #EXTINF:-1 group-title="HD | ТБ",СТАРТ HD
 http://31.210.208.171:8080/start/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="HD | ТБ",Старт Триумф
 http://88.218.242.237:8001/Start_Triumf_HD
-#EXTINF:-1 group-title="HD | ТБ",СТС HD
-http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="HD | ТБ",Сфера ТВ
 http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
 #EXTINF:-1 tvg-id="СТБ HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="7", ТБ HD UA
 https://live.uspeh.my/8090/video.m3u8?token=WhobqY9BarAQSVrK
-#EXTINF:-1 group-title="HD | ТБ",ТВ-3 HD
-http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="HD | ТБ",Твоё ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="7", ТЕТ HD UA
@@ -675,6 +669,8 @@ http://ashdi.vip/video30/1/films/handling.the.undead.2024.1080p.amzn.webdl.aac2.
 https://calypso.tortuga.tw/content/stream/films/the.bluff.2026.webdl.1080p.uaflix.dvo_123150/hls/1080/index.m3u8
 #EXTINF:-1 group-title="HD | Кіно",Ближче ніж будь-коли(2024)
 http://zetvideo.net/content/stream/films/drawing.closer/drawing.closer.2024.1080p.webdlrip.x264.aac.uaflix_6386/hls/index.m3u8
+#EXTINF:-1 tvg-id="Блокбастер HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BB%D0%BE%D0%BA%D0%B1%D0%B0%D1%81%D1%82%D0%B5%D1%80%20HD%20orig.png" catchup-days="0", Блокбастер HD
+https://live.uspeh.my/8939/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/4c/01/4c01f37b38ee2ab2a03351cb6a8468b8.jpg", Блюхер (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-421.rtbcdn.ru/hls-vod/mblQBBna0TBtOMAi8cmk9Q/1797688402/3326/0x5000c500fad6b3c5/196471b170324a409a40333bfc26ca30.mp4.m3u8?i=3840x1608_4447&streams=v1a1
@@ -1247,8 +1243,6 @@ https://live.uspeh.my/9469/video.m3u8?token=WhobqY9BarAQSVrK
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/303?unique=2026-05-22+10%3A23%3A31.311706&access_token=988ea5ef-296b-4c20-a38a-cb90605c7a89",Киномульт_HD
 http://kinowalk.hopto.org/kinomult_hd_live
-#EXTINF:-1 group-title="HD | Кіно",Кинопоказ HD
-http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="HD | Кіно",КИНОПРЕМЬЕРА HD
 http://91.205.196.7:8000/play/a02m
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://kinowalk.hopto.org/web/image/177/128x128?unique=2026-02-20%2001:57:49.533570&access_token=47c42de7-a71a-4cf9-8390-aa3f92f5aeb5",Кинотека
@@ -2847,8 +2841,8 @@ https://live.uspeh.my/9080/video.m3u8?token=WhobqY9BarAQSVrK
 https://live.uspeh.my/9084/video.m3u8?token=WhobqY9BarAQSVrK
 
 # ===== HD | Серіали (1) =====
-#EXTINF:-1 group-title="HD | Серіали",VIP Serial HD
-http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 group-title="HD | Серіали",Vip Serial HD
+http://176.113.48.221:8986/68
 
 # ===== HD | Спорт (66) =====
 #EXTINF:-1 CUID="116" number="2" tvg-id="1012" tvg-name="1012" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/Best4Sport%20HD%20LV.png" group-title="HD | Спорт",Best4SportTV HD LV
@@ -3122,7 +3116,7 @@ http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="HD | 18+",REDLIGHT HD
 http://92.114.85.87:8012/play/a004/index.m3u8
 
-# ===== SD | ТБ (512) =====
+# ===== SD | ТБ (509) =====
 #EXTINF:-1 group-title="SD | ТБ",.sci-fi
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1 group-title="SD | ТБ",1 არხი განათლება
@@ -3460,8 +3454,6 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 http://91.205.196.7:8000/play/a00z
 #EXTINF:-1 group-title="SD | ТБ",Kino TV
 http://194.152.35.17/kino-tv/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",Kinojam 2
-http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | ТБ",kinoman
 http://88.218.242.237:8001/kinoman
 #EXTINF:-1 group-title="SD | ТБ",Kinomiks
@@ -3490,12 +3482,10 @@ https://live.uspeh.my/8408/video.m3u8?token=JNbLLwxquHVfzGHP
 http://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
+#EXTINF:-1 group-title="SD | ТБ",M Золотая коллекция
+http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 #EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Mafia
 https://lbgo.bozztv.com/07/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ",magic disney
-http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 group-title="SD | ТБ",magic vhs
-http://185.76.10.53:8080/srv5/magic_vhs/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | ТБ",Marvel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=FuFZNcNGLgOEjrJm9tg_Xg&e=2097366156&scheme=https
@@ -3997,8 +3987,6 @@ https://lbgo.bozztv.com/07/ushba-m8/tracks-v1a1/mono.m3u8
 https://lbgo.bozztv.com/07/ushba-m9/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 6
 https://lbgo.bozztv.com/07/ushba-m1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ", Мосфильм. Золотая коллекция
-http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | ТБ",Моя Планета
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Мужской
@@ -4186,10 +4174,10 @@ http://45.11.139.43:8555/geghama/index.m3u8
 http://5.188.172.179/Shant/index.m3u8
 #EXTINF:-1 tvg-id="AM: ATV Fitness" tvg-logo="https://mytv.do.am/logo/fitnes.png" group-title="SD | ТБ",Ֆիթնես TV
 http://45.11.139.43:8555/fitnes/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",🚦❄️18.12.2026|11-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 group-title="SD | ТБ",🚦❄️18.12.2026|20-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
-# ===== SD | Кіно (1642) =====
+# ===== SD | Кіно (1640) =====
 #EXTINF:-1 group-title="SD | Кіно",007: СПЕКТР (2015)
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",101 далматинец (1996)
@@ -4451,8 +4439,6 @@ http://kinowalk.hopto.org/severtv_live
 https://live.uspeh.my/8358/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4",Solo ink
 http://kinowalk.hopto.org/soloink_live
-#EXTINF:-1 group-title="SD | Кіно",Star cinema
-http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688",STRIMACH
 http://kinowalk.hopto.org/strimach_live
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/185?unique=2026-02-20+01%3A57%3A49.533570&access_token=4aba44f6-7587-4ca4-a6d6-363908f56698",swat2k
@@ -5267,8 +5253,6 @@ https://river-4-427.rtbcdn.ru/hls-vod/njGo8A02cdPHLf3ZYyQzQw/1797687694/2080/0x5
 https://s5.mvzd.ru/content/uk/af/Dom_iz_peska_i_tumana_2003_x264_HDTVRip_1080p_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",Дом Кино
 http://176.113.48.221:8986/36
-#EXTINF:-1 group-title="SD | Кіно",Дом кино премиум
-http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-17/03/37/0337675f7ffa6045aec901a995e593e0.jpg", Дом с привидениями (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-477.rtbcdn.ru/hls-vod/NTVT8Q5iCrOwdRLxGwcA4w/1797687649/3258/0x5000c500dc449ed8/8a1ecfd9f6d54adf93b5772fed30c78a.mp4.m3u8?i=1920x1080_2490&streams=v1a1
@@ -6244,6 +6228,8 @@ https://river-3-348.rtbcdn.ru/hls-vod/83LYKz2cX7xO4P2K7ewa1w/1797687680/2644/0x5
 https://river-4-422.rtbcdn.ru/hls-vod/zczhIUdbB9r3NIEsBntp0g/1797687540/2680/0x5000039ce8637145/c7d03c60403649e194214129e1d262c8.mp4.m3u8?i=848x352_537&streams=v1a1
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://1rus.ru/content/sg/z2/965463_JPG_720x406.webp",Мост через реку Квай (1957)
 https://s6.mvzd.ru/content/2h/j5/Most_cherez_reku_Kvay_film_1957__1080p.m3u8
+#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" group-title="SD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8707/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="7", Мосфильм. Золотая коллекция
+https://live.uspeh.my/8707/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-29/ca/f9/caf9481c8b53b8cac4f0082a33b82357.jpg", Мотор Сити (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-428.rtbcdn.ru/hls-vod/BU_1J6wUCYycekGKQitKqg/1797687455/3586/0x5000c500fad7c08c/c7f84b54f29040f899b6ef2dbc1f9474.mp4.m3u8?i=3840x1600_15246&streams=v1a1
@@ -6273,7 +6259,7 @@ https://s2.mvzd.ru/content/ms/ti/mstiteli_-_Trim_1080p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-452.rtbcdn.ru/hls-vod/5vqStte5uhNPWl-X_YB4tw/1797687699/2209/0x5000c500e7d667cc/c5bc2755467641c88869a2460a5b6051.mp4.m3u8?i=848x360_567&streams=v1a1
 #EXTINF:-1 group-title="SD | Кіно",Мужское кино
-http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+http://176.113.48.221:8986/136
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://1rus.ru/content/6z/bl/48621456_JPG_720x406.webp",Мужчина глядящий на юго-восток (1986)
 https://s5.mvzd.ru/content/u8/s8/Muzhchina_glyadyashhiy_na_YUgo_Vostok_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/aa/7a/aa7a38c81ee3f435b379f3c270e7b891.jpg", Мужья в деле (2026)
@@ -7343,8 +7329,6 @@ http://ashdi.vip/video15/1/new/the.snow.sister.2024.ua_153487/hls/BKeMlHaNkPtdng
 https://river-4-439.rtbcdn.ru/hls-vod/oR9rQwJPqvyRohuSfXPJ-w/1797687427/3476/0x5000c500fae0ae32/c967dd6fcd04483f9bfcddceabfda887.mp4.m3u8?i=1920x800_2260&streams=v1a1
 #EXTINF:-1 group-title="SD | Кіно",Собачі дні(2024)
 http://ashdi.vip/video15/2/new/dogdays_151449/hls/BKeMlHaNkPtdngjhBIw=/index.m3u8
-#EXTINF:-1 group-title="SD | Кіно",Советская Киноклассика
-http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="SD | Кіно",Создатель (1985)
 https://s2.mvzd.ru/content/so/zd/Sozdatel_1985_XviD_DVDRip_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",Создатель (2023)
