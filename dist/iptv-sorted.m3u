@@ -1,6 +1,6 @@
 #EXTM3U
 
-# ===== HD | ТБ (166) =====
+# ===== HD | ТБ (168) =====
 #EXTINF:-1 group-title="HD | ТБ",1+1 Ukraine HD
 http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 group-title="HD | ТБ" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
@@ -281,6 +281,8 @@ https://live.uspeh.my/8243/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | ТБ", Еспресо TV HD
 #EXTVLCOPT:http-user-agent=UA
 https://ext.cdn.nashnet.tv/228.0.0.191/index.m3u8
+#EXTINF:-1 group-title="HD | ТБ",Живи активно HD
+http://185.249.173.133:3333/play/a08l/index.m3u8
 #EXTINF:-1 group-title="HD | ТБ",ЗАКОН ТВ+
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 tvg-id="К1 HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0", К1 HD UA
@@ -294,6 +296,8 @@ https://live.uspeh.my/8130/video.m3u8?token=WhobqY9BarAQSVrK
 https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8
 #EXTINF:-1 group-title="HD | ТБ",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
+#EXTINF:-1 group-title="HD | ТБ",МАТЧ HD
+http://tv.ttk.mx:9094
 #EXTINF:-1 tvg-id="Мега HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="7", Мега HD UA
 https://live.uspeh.my/8100/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | ТБ",МИ+ УКРАЇНА HD
@@ -342,7 +346,7 @@ http://91.205.196.7:8000/play/a02l
 #EXTINF:-1 group-title="HD | ТБ",Ֆիթնես ՏՎ HD
 http://91.205.196.7:8000/play/a02x
 
-# ===== HD | Кіно (897) =====
+# ===== HD | Кіно (898) =====
 #EXTINF:-1 tvg-id=".red HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" catchup-days="0", .red HD
 https://live.uspeh.my/8929/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-11/fa/6a/fa6a945e44e29cc89d422a21f013e0f8.jpg", 12 обезьян (1995)
@@ -1232,7 +1236,7 @@ https://live.uspeh.my/8944/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 CUID="116" number="2" tvg-id="1304" tvg-name="1304" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD%20KZ.png" group-title="HD | Кіно",Кино Драма HD KZ
 https://live.uspeh.my/9293/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="HD | Кіно",Кино ТВ HD
-http://tv.ttk.mx:9113
+http://185.249.173.133:3333/play/a07a/index.m3u8
 #EXTINF:-1 CUID="116" number="2" tvg-id="1332" tvg-name="1332" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%91%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%20HD%20KZ.png" group-title="HD | Кіно",КиноБоевик HD KZ
 https://live.uspeh.my/9320/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="HD | Кіно",Кинокомедия
@@ -1711,6 +1715,8 @@ https://river-6-604.rtbcdn.ru/hls-vod/utdhOUgtQ4bsm5GRqKtIgA/1797688150/2634/0x5
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/4d/66/4d665a6cf0504841f4495c1fad260352.jpg", Ночь всегда приходит (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-6-602.rtbcdn.ru/hls-vod/8cD_esYcZReNN-9VbNmReQ/1797688260/2179/0x5000c500e74e869f/88c2c5a08a14448dbed52b4697b425c6.mp4.m3u8?i=3840x2160_3149&streams=v1a1
+#EXTINF:-1 group-title="HD | Кіно",Нікчемний Я 4 2024 професійний дубльований
+https://calypso.tortuga.tw/content/stream/films/despicable.me.4.2024.bdremux.1080p.ledoyen.dub_102367/hls/1080/index.m3u8
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-02/9b/de/9bde1a3609c5f06711aeaf0d31746ce7.jpg", О'Ромео (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-480.rtbcdn.ru/hls-vod/LOK0ZxXKiNzJKCcXLwxSvA/1797688192/2219/0x5000c5007446bc43/e949c9c6bae94535b576e1aca93a151b.mp4.m3u8?i=3840x1632_11320&streams=v1a1
@@ -2931,6 +2937,8 @@ http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
 http://31.148.5.241:80/Match_Football_2_HD/index.m3u8
 #EXTINF:-1 group-title="HD | Спорт",Match_Football_3_HD
 http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
+#EXTINF:-1 group-title="HD | Спорт",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
 #EXTINF:-1 CUID="116" number="2" tvg-id="921" tvg-name="921" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/QazSport%20HD.png" group-title="HD | Спорт",QazSport HD KZ
 https://live.uspeh.my/8541/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="1329" tvg-name="1329" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/QFootball%20HD%20KZ.png" group-title="HD | Спорт",QFootball HD KZ
@@ -2965,10 +2973,8 @@ https://live.uspeh.my/9192/video.m3u8?token=JNbLLwxquHVfzGHP
 http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 group-title="HD | Спорт",МАТЧ ФУТБОЛ 2 HD
 http://91.205.196.7:8000/play/a030
-#EXTINF:-1 CUID="116" number="2" tvg-id="167" tvg-name="167" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%90%D0%A2%D0%A7!%20+0%20(%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4).png" group-title="HD | Спорт",МАТЧ! HD
-https://live.uspeh.my/8179/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 CUID="116" number="2" tvg-id="219" tvg-name="219" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%203%20FHD.png" group-title="HD | Спорт",МАТЧ! ФУТБОЛ 3 HD
-https://live.uspeh.my/8238/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 group-title="HD | Спорт", Матч! Футбол 3 HD
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
 #EXTINF:-1 CUID="116" number="2" tvg-id="548" tvg-name="548" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/myach.png" group-title="HD | Спорт",МЯЧ HD
 https://live.uspeh.my/8368/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="HD | Спорт"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0", Суспільне Спорт HD UA
@@ -3014,7 +3020,7 @@ https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
 #EXTINF:-1 group-title="HD | Музика",XPTV1 (720p)
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 
-# ===== HD | Діти (8) =====
+# ===== HD | Діти (7) =====
 #EXTINF:-1 tvg-id="BOX Anime HD" group-title="HD | Діти"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Anime%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8984/video-${start}-${duration}.m3u8?token=WhobqY9BarAQSVrK" timeshift="1", BOX Anime HD
 https://live.uspeh.my/8984/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="HD | Діти",В гостях у сказки HD
@@ -3027,8 +3033,6 @@ http://31.131.141.195:8000/play/1080/index.m3u8
 https://zetvideo.net:443/content/stream/films/stopmotion.2023.1080p.webdlrip.x264.aac.uaflix_5318/hls/./1080/index.m3u8
 #EXTINF:-1 group-title="HD | Діти",Мульт HD
 http://185.46.16.239:8000/Mir_24
-#EXTINF:-1 group-title="HD | Діти",Нікчемний Я 4 2024 професійний дубльований
-https://calypso.tortuga.tw/content/stream/films/despicable.me.4.2024.bdremux.1080p.ledoyen.dub_102367/hls/1080/index.m3u8
 #EXTINF:-1 group-title="HD | Діти",Супергерои
 http://185.46.16.239:8000/National_Geographic_HD
 
@@ -3158,8 +3162,6 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 https://live.uspeh.my/8695/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="SD | ТБ",Afrobeats 247
 https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Ai Video
-https://lbgo.bozztv.com/07/ushba-aivideo/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Aiva
 http://31.210.208.171:8080/aiva/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="SD | ТБ",Al Zahra TV
@@ -3173,12 +3175,12 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/chunk
 #EXTINF:-1 group-title="SD | ТБ",Amazon Prime Video mans' club
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=_hgBWTC3Z_LoSXt2HRiFXg&e=2097366155&scheme=https
+#EXTINF:-1 group-title="SD | ТБ",Amedia 1
+http://185.249.173.133:3333/play/a07i/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Amedia 2
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Amedia Hit
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
-#EXTINF:-1 group-title="SD | ТБ",amedia1
-http://85.117.61.84/amedia1/index.m3u8
 #EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="SD | ТБ",ANTENNA Азиатские боевики
 https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="AntennaAziatskieUzhasy.ru" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="SD | ТБ",ANTENNA Азиатские ужасы
@@ -3384,8 +3386,6 @@ http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER
 http://176.113.48.221:8986/141
 #EXTINF:-1 group-title="SD | ТБ",fashion
 http://85.117.61.84/fashion/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Fashion TV
-https://lbgo.bozztv.com/07/ushba93/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ",FashionTV Czech&Slovak
 http://lb.streaming.sk/fashiontv/stream/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Finest TV
@@ -3454,8 +3454,8 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 http://91.205.196.7:8000/play/a00z
 #EXTINF:-1 group-title="SD | ТБ",Kino TV
 http://194.152.35.17/kino-tv/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",kinoman
-http://88.218.242.237:8001/kinoman
+#EXTINF:-1 group-title="SD | ТБ",Kinoman
+http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Kinomiks
 http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Kinopremyera
@@ -3464,8 +3464,6 @@ http://185.121.1.163:8083/Kinopremyera/index.m3u8
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",KO TV
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Kpop Play TV
-https://lbgo.bozztv.com/07/ushba-m4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ",KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
 #EXTINF:-1 group-title="SD | ТБ",Kино TV
@@ -3484,8 +3482,6 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",M Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Mafia
-https://lbgo.bozztv.com/07/ushba-mafia/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Marvel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=FuFZNcNGLgOEjrJm9tg_Xg&e=2097366156&scheme=https
@@ -3498,7 +3494,7 @@ http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",MMA-TV.COM
 http://31.210.208.171:8080/mma_tv/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="SD | ТБ",Moldova 1
-http://116.202.113.254:8888/Moldova1hd
+https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Moldova TV sd
 http://89.38.8.130:39435
 #EXTINF:-1 group-title="SD | ТБ",mult
@@ -3619,6 +3615,8 @@ https://kgtv.online/live/yutc/index.m3u8
 https://kgtv.online/live/alatoo24/chunklist_w1210136565.m3u8
 #EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1791637174/tpgcvk1nrjhqenjhobn1.png",Ош ТВ
 https://kgtv.online/live/osh_tv/0.m3u8
+#EXTINF:-1 group-title="SD | ТБ",Qazaqstan KZ
+https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="SD | ТБ",Ran 1
 http://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/ran1_high/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Ran TV Israel
@@ -3671,6 +3669,8 @@ https://ikomg-kazakh.akamaized.net/kazakh/kazakh.m3u8
 http://85.117.61.84/silkuniversal/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Sonnenklar.TV
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",STAR TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",STS
@@ -3727,6 +3727,8 @@ http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",TV Torun
 http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
+#EXTINF:-1 group-title="SD | ТБ",TV XXI
+http://185.249.173.133:3333/play/a09n/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="SD | ТБ",TV1000 Action
@@ -3770,12 +3772,22 @@ https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
 #EXTINF:-1 CUID="116" number="2" tvg-id="1047" tvg-name="1047" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/Viasat%20Kino%20Comedy.png" group-title="SD | ТБ",Viasat Kino Comedy LV
 https://live.uspeh.my/9019/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 group-title="SD | ТБ",viju Explore
+http://185.249.173.133:3333/play/a0b3/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",viju TV1000
+http://185.249.173.133:3333/play/a0b2/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
+#EXTINF:-1 group-title="SD | ТБ",viju TV1000 р
+http://185.249.173.133:3333/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",viju+ Comedy
+http://185.249.173.133:3333/play/a073/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",viju+ Planet
-http://176.113.48.221:8986/98
-#EXTINF:-1 group-title="SD | ТБ",vijuTV1000
-http://85.117.37.43/vijuTV1000/index.m3u8
+http://185.249.173.133:3333/play/a07b/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",viju+ Premiere
+http://185.249.173.133:3333/play/a071/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Vip Comedy
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Vip Premiere
@@ -3790,6 +3802,8 @@ https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/master.m3u8
 https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
 #EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115861/faptyiqqipirkgcqfvs4.png",XPTV
 https://kgtv.online/live/xptv/xptv1.m3u8
+#EXTINF:-1 group-title="SD | ТБ",Zee Russia
+http://185.249.173.133:3333/play/a08y/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Óčko
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Авто 24
@@ -3834,6 +3848,8 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=uzhWwQqRqLFEVBX_Lp1CaQ&e=2097366153&scheme=https
 #EXTINF:-1 group-title="SD | ТБ",ДИКАЯ охота и рыбалка
 http://176.113.48.221:8986/80
+#EXTINF:-1 group-title="SD | ТБ",Дикий
+http://185.249.173.133:3333/play/a0ak/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",ДОЖДЬ
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Домашние животные
@@ -3966,8 +3982,6 @@ https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Маша и медведь
-https://lbgo.bozztv.com/07/ushba79/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Мелодрамы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=3H7SWVzafRiqzxuGW2-wxQ&e=2097366149&scheme=https
@@ -3975,18 +3989,6 @@ https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=3H
 https://fr-01.smotret-televizor.sbs/live/ab-CgzO9cXgr3FUQ.m3u8
 #EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мистер Бин
 https://lbgo.bozztv.com/07/ushba45/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 1
-https://lbgo.bozztv.com/07/ushba-t8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 2
-https://lbgo.bozztv.com/07/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 3
-https://lbgo.bozztv.com/07/ushba-m7/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 4
-https://lbgo.bozztv.com/07/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 5
-https://lbgo.bozztv.com/07/ushba-m9/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SD | ТБ" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 6
-https://lbgo.bozztv.com/07/ushba-m1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Моя Планета
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",Мужской
@@ -4009,6 +4011,8 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1Qi
 http://tv.ttk.mx:9195
 #EXTINF:-1 group-title="SD | ТБ",НСТ SD
 http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 group-title="SD | ТБ",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
 #EXTINF:-1 group-title="SD | ТБ",НТК
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 group-title="SD | ТБ",НТК Коломия
@@ -4174,10 +4178,10 @@ http://45.11.139.43:8555/geghama/index.m3u8
 http://5.188.172.179/Shant/index.m3u8
 #EXTINF:-1 tvg-id="AM: ATV Fitness" tvg-logo="https://mytv.do.am/logo/fitnes.png" group-title="SD | ТБ",Ֆիթնես TV
 http://45.11.139.43:8555/fitnes/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",🚦❄️18.12.2026|20-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 group-title="SD | ТБ",🚦❄️19.12.2026|12-50|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
-# ===== SD | Кіно (1640) =====
+# ===== SD | Кіно (1642) =====
 #EXTINF:-1 group-title="SD | Кіно",007: СПЕКТР (2015)
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",101 далматинец (1996)
@@ -4308,6 +4312,8 @@ http://kinowalk.hopto.org/kinostream_rezerv_live
 https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/393?unique=2026-09-20+06%3A22%3A28.579205&access_token=ab2bf2e0-20e6-492a-a6ea-6a1ef15c4f51",film4khdLIVE
 http://kinowalk.hopto.org/film4khdclub_live
+#EXTINF:-1 group-title="SD | Кіно",FilmBox
+http://185.249.173.133:3333/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="FilmBox + ONE" group-title="SD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/FilmBox_ONE.png" catchup-days="0", FilmBox + ONE
 https://live.uspeh.my/8938/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/326?unique=2026-06-26+14%3A51%3A18.003467&access_token=85cfea0b-99c3-4be9-9e19-6e92b9254d71",FilmsSerialsEveryDay
@@ -4439,6 +4445,8 @@ http://kinowalk.hopto.org/severtv_live
 https://live.uspeh.my/8358/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4",Solo ink
 http://kinowalk.hopto.org/soloink_live
+#EXTINF:-1 group-title="SD | Кіно",Star Cinema
+http://185.249.173.133:3333/play/a0a9/index.m3u8
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688",STRIMACH
 http://kinowalk.hopto.org/strimach_live
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/185?unique=2026-02-20+01%3A57%3A49.533570&access_token=4aba44f6-7587-4ca4-a6d6-363908f56698",swat2k
@@ -4453,8 +4461,6 @@ http://kinowalk.hopto.org/timetomovie_live
 http://kinowalk.hopto.org/topmomentlive_live
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/341?unique=2026-07-28+12%3A05%3A20.347774&access_token=5fa38c99-16ab-4396-af71-4c31e9a03afb",TopMoment TV
 http://kinowalk.hopto.org/topmoment_live
-#EXTINF:-1 tvg-id="TV XXI" group-title="SD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/TV%20XXI%20orig.png" catchup-days="0", TV XXI
-https://live.uspeh.my/8213/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Кіно",TV1000 кино
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 group-title="SD | Кіно",TV1000 р кино
@@ -5611,6 +5617,8 @@ https://s6.mvzd.ru/content/o4/xq/King_Kong_1933_BDRip_1080p_1__1080p.m3u8
 https://s6.mvzd.ru/content/tp/ji/King-Kong_King_Kong_1976_BDRip-HEVC_1080p_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",Кино 1 International
 http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 group-title="SD | Кіно",Кино 24
+http://185.249.173.133:3333/play/a09p/index.m3u8
 #EXTINF:-1 group-title="SD | Кіно",Кино и Жизнь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=9K3J-xkv1JMAsoOemt3Cvw&e=2097366148&scheme=https
@@ -7980,15 +7988,17 @@ http://zetvideo.net/content/stream/films/godzilla_x_kong_the_new_empire_2024_web
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/169?unique=2026-02-20+01%3A57%3A49.533570&access_token=4c27b016-2184-4577-8cc6-c670c1336db1",𝕂𝔸ℂℂ𝔼𝕋𝔸
 http://kinowalk.hopto.org/kasseta_live
 
-# ===== SD | Серіали (3) =====
+# ===== SD | Серіали (4) =====
 #EXTINF:-1 CUID="116" number="2" tvg-id="1410" tvg-name="1410" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/BeeTV%20Series%202.png" group-title="SD | Серіали",BeeTV Series KZ
 https://live.uspeh.my/9105/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="SD | Серіали",mirseriala
 http://85.117.61.84/mirseriala/index.m3u8
+#EXTINF:-1 group-title="SD | Серіали",viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
 #EXTINF:-1 group-title="SD | Серіали",Сериал Пёс
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 
-# ===== SD | Спорт (46) =====
+# ===== SD | Спорт (47) =====
 #EXTINF:-1 CUID="116" number="2" tvg-id="1326" tvg-name="1326" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/BeeTV%20Sport%202.png" group-title="SD | Спорт",BeeTV Sport KZ
 https://live.uspeh.my/9314/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="SD | Спорт",Bein EXTRAS
@@ -7999,10 +8009,10 @@ http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 http://200.108.187.214:8000/play/a091/index.m3u8
 #EXTINF:-1 group-title="SD | Спорт", ESPN 3
 http://200.108.187.214:8000/play/a0c3/index.m3u8
-#EXTINF:-1 CUID="116" number="2" tvg-id="13" tvg-name="13" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Eurosport%201%20HD.png" group-title="SD | Спорт",Eurosport 1
-https://live.uspeh.my/8013/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 CUID="116" number="2" tvg-id="562" tvg-name="562" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/EUROSPORT%202%20HD%20SE.png" group-title="SD | Спорт",Eurosport 2
-https://live.uspeh.my/8014/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 group-title="SD | Спорт", Eurosport 1
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+#EXTINF:-1 group-title="SD | Спорт", Eurosport 2
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
 #EXTINF:-1 group-title="SD | Спорт",eurosport1 EN
 http://85.117.37.43/eurosport1/index.m3u8
 #EXTINF:-1 group-title="SD | Спорт",Extreme Sports
@@ -8029,6 +8039,8 @@ https://live.uspeh.my/8234/video.m3u8?token=WhobqY9BarAQSVrK
 https://live.uspeh.my/8235/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="SD | Спорт",sport m
 http://newsr1.roshen.live:8080/vAu5sUNHz3/tracks-v1a1/mono.m3u8?token=XSOdznpeFPEURAYS
+#EXTINF:-1 group-title="SD | Спорт",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
 #EXTINF:-1 group-title="SD | Спорт",SPORT!+ Арена
 http://tv.ttk.mx:9153
 #EXTINF:-1 group-title="SD | Спорт",SPORT!+ БОЕЦ
@@ -8252,8 +8264,8 @@ http://45.145.32.13:20440/tiji/index.m3u8?token=test
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 group-title="SD | Діти",В гостях у сказки
 http://45.145.32.13:20440/sony_turbo/index.m3u8?token=test
-#EXTINF:-1 group-title="SD | Діти",Детский мир
-http://tv.ttk.mx:9063
+#EXTINF:-1 group-title="SD | Діти",Детский Мир
+http://185.249.173.133:3333/play/a07w/index.m3u8
 #EXTINF:-1 group-title="SD | Діти",Детское кино International
 https://v2.catcast.tv/content/38720/index.m3u8
 #EXTINF:-1 group-title="SD | Діти",Дитячий потяг(2024)
@@ -8285,7 +8297,7 @@ http://185.46.16.239:8000/Detskiy
 #EXTINF:-1 group-title="SD | Діти",Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 
-# ===== SD | Пізнавальні (36) =====
+# ===== SD | Пізнавальні (35) =====
 #EXTINF:-1 group-title="SD | Пізнавальні", Animal Planet
 https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
 #EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="SD | Пізнавальні",ANTENNA История
@@ -8326,14 +8338,12 @@ https://streamer103.neterra.tv/travel/travel_SD.m3u8
 https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 group-title="SD | Пізнавальні",Viasat Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1 group-title="SD | Пізнавальні",viju Nature
+http://185.249.173.133:3333/play/a0b5/index.m3u8
 #EXTINF:-1 group-title="SD | Пізнавальні",vijuhistory
 http://85.117.37.43/vijuhistory/index.m3u8
-#EXTINF:-1 group-title="SD | Пізнавальні",vijunature
-http://85.117.37.43/vijunature/index.m3u8
 #EXTINF:-1 channel-id="SamsungTVPlus-USBD3500027DS" tvg-name="ZenLIFE by Stingray" tvg-id="USBD3500027DS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500027DS_20240520T212949SQUARE.png" group-title="SD | Пізнавальні"  tvg-chno="4578",ZenLIFE by Stingray
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
-#EXTINF:-1 tvg-id="Дикий" group-title="SD | Пізнавальні"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B8%D0%B9%20orig.png" catchup-days="0", Дикий
-https://live.uspeh.my/9205/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="SD | Пізнавальні",Доктор
 http://185.46.16.239:8000/Doktor
 #EXTINF:-1 group-title="SD | Пізнавальні",Живая планета
