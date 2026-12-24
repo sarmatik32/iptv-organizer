@@ -54,7 +54,7 @@ https://live.uspeh.my/8077/video.m3u8?token=CnzFfhGywnYLtwQr
 http://194.213.121.1:4321/udp/228.0.3.225:1234
 #EXTINF:-1 group-title="HD | ТБ",CTV HD
 http://194.213.121.1:4321/udp/228.0.3.239:1234
-#EXTINF:-1 group-title="HD | ТБ",detective_lam_hd HD
+#EXTINF:-1 group-title="HD | ТБ",Detective Jam HD
 http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 CUID="116" number="2" tvg-id="886" tvg-name="886" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/Duo3%20HD%20EE.png" group-title="HD | ТБ",Duo 3 HD EE
 https://live.uspeh.my/8791/video.m3u8?token=JNbLLwxquHVfzGHP
@@ -328,7 +328,7 @@ http://langate.tv/promin/live_720/index.m3u8
 #EXTINF:-1 tvg-id="Інтер HD UA" group-title="HD | ТБ"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Інтер HD UA
 https://live.uspeh.my/8089/video.m3u8?token=CnzFfhGywnYLtwQr
 
-# ===== HD | Кіно (981) =====
+# ===== HD | Кіно (980) =====
 #EXTINF:-1 tvg-id=".red HD" group-title="HD | Кіно"  tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" catchup-days="0", .red HD
 https://live.uspeh.my/8929/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-11/fa/6a/fa6a945e44e29cc89d422a21f013e0f8.jpg", 12 обезьян (1995)
@@ -469,8 +469,6 @@ http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-C-MARVEL/video.m3u8?token=bW
 https://live.uspeh.my/8949/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:0 tvg-id="elb1167" catchup="flussonic" catchup-days="3" tvg-name="Cinema Космос ТВ HD" group-title="HD | Кіно" tvg-logo="http://img.velestore.su/img/logos/films/cosmostv.png",Cinema Космос ТВ HD
 http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/cinemacosmos/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
-#EXTINF:0 tvg-id="elb1287" catchup="flussonic" catchup-days="3" tvg-name="Detective Jam HD" group-title="HD | Кіно" tvg-logo="http://img.velestore.su/img/logos/films/detectivejam.png",Detective Jam HD
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DETECTIVE_JAM/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1 group-title="HD | Кіно" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-13/9e/09/9e0905d3cf848fadd0dc0b07af2ef2af.jpg", F1 (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/0wV6oonT8SiZFfkFyzXVgg/1798367063/2223/0x5000c500e74e84a7/fe922bf69aab4a39b872e94f5279a75d.mp4.m3u8?i=3840x1600_10604&streams=v1a1
@@ -4357,7 +4355,7 @@ http://45.11.139.43:8555/geghama/index.m3u8
 http://5.188.172.179/Shant/index.m3u8
 #EXTINF:-1 tvg-id="AM: ATV Fitness" tvg-logo="https://mytv.do.am/logo/fitnes.png" group-title="SD | ТБ",Ֆիթնես TV
 http://45.11.139.43:8555/fitnes/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",🚦❄️24.12.2026|05-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 group-title="SD | ТБ",🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 # ===== SD | Кіно (1714) =====
