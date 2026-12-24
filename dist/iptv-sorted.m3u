@@ -4045,8 +4045,8 @@ http://tv.ttk.mx:9035
 http://5.188.221.43:8080/play/domashniy
 #EXTINF:-1 group-title="SD | ТБ",Домашний 720x576
 http://31.131.141.195:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",ДОРАМА
-http://31.210.208.171:8080/dorama/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="SD | ТБ",Дорама
+https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="SD | ТБ",Дорамы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=Uu1bGB03bvYDPTofcnthxg&e=2097366149&scheme=https
@@ -4357,10 +4357,10 @@ http://45.11.139.43:8555/geghama/index.m3u8
 http://5.188.172.179/Shant/index.m3u8
 #EXTINF:-1 tvg-id="AM: ATV Fitness" tvg-logo="https://mytv.do.am/logo/fitnes.png" group-title="SD | ТБ",Ֆիթնես TV
 http://45.11.139.43:8555/fitnes/index.m3u8
-#EXTINF:-1 group-title="SD | ТБ",🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1 group-title="SD | ТБ",🚦❄️24.12.2026|05-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
-# ===== SD | Кіно (1713) =====
+# ===== SD | Кіно (1714) =====
 #EXTINF:-1 group-title="SD | Кіно",007: СПЕКТР (2015)
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 group-title="SD | Кіно",101 далматинец (1996)
@@ -4682,6 +4682,8 @@ http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/dHYxMDAwX3/video.m3u8?token=bW
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 group-title="SD | Кіно",TV1000 р кино
 http://tv.ttk.mx:9183
+#EXTINF:-1 group-title="SD | Кіно",TV1000 Русское кино
+https://str5.tvcom.uz/66/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/319?unique=2026-07-27+09%3A42%3A04.878357&access_token=b98f5d01-7f28-4de9-975b-62a52d41a566",Tyty35Rus
 http://kinowalk.hopto.org/tytytv_live
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/274?unique=2026-04-19+06%3A54%3A40.063208&access_token=e76a1864-808d-4b32-9fd1-5306c12157fd",Tоny
@@ -8319,13 +8321,15 @@ http://zetvideo.net/content/stream/films/godzilla_x_kong_the_new_empire_2024_web
 #EXTINF:-1 group-title="SD | Кіно" tvg-logo="http://kinowalk.hopto.org/static-content/logo/169?unique=2026-02-20+01%3A57%3A49.533570&access_token=4c27b016-2184-4577-8cc6-c670c1336db1",𝕂𝔸ℂℂ𝔼𝕋𝔸
 http://kinowalk.hopto.org/kasseta_live
 
-# ===== SD | Серіали (4) =====
+# ===== SD | Серіали (5) =====
 #EXTINF:-1 CUID="116" number="2" tvg-id="1410" tvg-name="1410" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/BeeTV%20Series%202.png" group-title="SD | Серіали",BeeTV Series KZ
 https://live.uspeh.my/9105/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="SD | Серіали",mirseriala
 http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 group-title="SD | Серіали",viju+ Serial
 http://185.249.173.133:3333/play/a07c/index.m3u8
+#EXTINF:-1 group-title="SD | Серіали",VIP Serial
+https://str5.tvcom.uz/234/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="SD | Серіали",Сериал Пёс
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 
